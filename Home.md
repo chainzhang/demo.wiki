@@ -45,4 +45,7 @@ auto s = "{ \"say\" : \"Hello World\" }";
     d.Parse<rapidjson::ParseFlag::kParseDefaultFlags>(f_content.c_str());
     rapidjson::Value& des = d["profile"]["des"];
     CCLOG("Cocos is %s", des.GetString());
+
+
+{"say":"Hello World","array":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}
 ```
